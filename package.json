@@ -1,0 +1,14 @@
+{
+  "name": "whattoeat-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write \"**/*.html\"",
+    "format:check": "prettier --check \"**/*.html\"",
+    "lint": "htmlhint \"**/*.html\""
+  },
+  "devDependencies": {
+    "htmlhint": "^1.9.1",
+    "prettier": "^3.8.1"
+  }
+}
